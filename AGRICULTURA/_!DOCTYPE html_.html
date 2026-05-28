@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agrofloresta</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f8f1;
+      color:#2f3e2f;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      background:
+        linear-gradient(rgba(19, 99, 39, 0.45), rgba(0,0,0,0.45)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK2QYY_VqpjP8krfalEvbnH-K3tJS3LyW09A&s');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:700px;
+      animation:fadeIn 1.5s ease;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:#6ab04c;
+      color:white;
+      padding:15px 30px;
+      border:none;
+      border-radius:30px;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+      text-decoration:none;
+      display:inline-block;
+    }
+
+    .btn:hover{
+      background:#4b8b2c;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .titulo h2{
+      font-size:2.5rem;
+      color:#3d5a2a;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#3d5a2a;
+    }
+
+    .beneficios{
+      background:#dff0d8;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    .beneficios ul{
+      list-style:none;
+      margin-top:30px;
+    }
+
+    .beneficios li{
+      margin:15px 0;
+      font-size:1.2rem;
+    }
+
+    footer{
+      background:#2f3e2f;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    .contador{
+      margin-top:30px;
+      font-size:2rem;
+      color:#4b8b2c;
+      font-weight:bold;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Agrofloresta Viva</h1>
+      <p>
+        Cultivando alimentos, restaurando florestas e promovendo
+        sustentabilidade através da integração entre natureza e agricultura.
+      </p>
+
+      <a href="#sobre" class="btn">Explorar</a>
+    </div>
+  </header>
+
+  <section id="sobre">
+    <div class="titulo">
+      <h2>O que é Agrofloresta?</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80" alt="">
+        <div class="card-content">
+          <h3>Produção Sustentável</h3>
+          <p>
+            Sistemas agroflorestais unem árvores, alimentos e biodiversidade
+            em equilíbrio ecológico.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=900&q=80" alt="">
+        <div class="card-content">
+          <h3>Recuperação do Solo</h3>
+          <p>
+            A diversidade de plantas melhora a fertilidade e reduz erosões.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="">
+        <div class="card-content">
+          <h3>Biodiversidade</h3>
+          <p>
+            A agrofloresta favorece a fauna, a flora e o equilíbrio climático.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="beneficios">
+    <div class="titulo">
+      <h2>Benefícios da Agrofloresta</h2>
+    </div>
+
+    <ul>
+      <li>🌱 Conservação ambiental</li>
+      <li>🌳 Reflorestamento natural</li>
+      <li>💧 Preservação da água</li>
+      <li>🍎 Produção de alimentos saudáveis</li>
+      <li>🐝 Aumento da biodiversidade</li>
+    </ul>
+
+    <div class="contador">
+      Árvores plantadas: <span id="contador">0</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Agrofloresta Viva | Natureza e produção em harmonia</p>
+  </footer>
+
+  <script>
+    // Contador animado
+    let numero = 0;
+    const contador = document.getElementById("contador");
+
+    const intervalo = setInterval(() => {
+      numero += 5;
+      contador.textContent = numero;
+
+      if(numero >= 1000){
+        clearInterval(intervalo);
+      }
+    }, 20);
+
+    // Scroll suave
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e){
+        e.preventDefault();
+
+        const destino = document.querySelector(this.getAttribute('href'));
+
+        destino.scrollIntoView({
+          behavior:'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
+<!-- =========================================
+AGROFLORESTA VIVA - WEBSITE COMPLETO
+HTML + CSS + JAVASCRIPT
+========================================= -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrofloresta Viva</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f4f8f1;
+      color:#2e3b2f;
+      overflow-x:hidden;
+    }
+
+    /* MENU */
+
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      left:0;
+      background:rgba(34, 53, 28, 0.92);
+      padding:15px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:999;
+    }
+
+    nav h2{
+      color:#fff;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#9be564;
+    }
+
+    /* HERO */
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=80');
+
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:800px;
+      animation:fadeIn 1.5s ease;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      line-height:1.7;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#6ab04c;
+      color:white;
+      border-radius:40px;
+      text-decoration:none;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:#4f8a37;
+      transform:scale(1.05);
+    }
+
+    /* GERAL */
+
+    section{
+      padding:90px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .titulo h2{
+      font-size:2.8rem;
+      color:#365b2c;
+    }
+
+    /* CARDS */
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      margin-bottom:15px;
+      color:#365b2c;
+    }
+
+    /* BENEFÍCIOS */
+
+    .beneficios{
+      background:#dff0d8;
+      border-radius:20px;
+    }
+
+    .beneficios ul{
+      list-style:none;
+      margin-top:30px;
+    }
+
+    .beneficios li{
+      margin:15px 0;
+      font-size:1.2rem;
+    }
+
+    /* DICAS */
+
+    .dicas{
+      background:white;
+    }
+
+    .dica-box{
+      background:#eef8e8;
+      padding:25px;
+      border-left:8px solid #6ab04c;
+      margin-bottom:25px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .dica-box:hover{
+      transform:translateX(8px);
+    }
+
+    .dica-box h3{
+      margin-bottom:10px;
+      color:#365b2c;
+    }
+
+    /* GALERIA */
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .galeria img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:15px;
+      transition:0.4s;
+    }
+
+    .galeria img:hover{
+      transform:scale(1.03);
+    }
+
+    /* CONTADOR */
+
+    .contador-box{
+      text-align:center;
+      margin-top:40px;
+    }
+
+    .contador{
+      font-size:3rem;
+      color:#4f8a37;
+      font-weight:bold;
+    }
+
+    /* FORMULÁRIO */
+
+    form{
+      max-width:700px;
+      margin:auto;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    input,
+    textarea{
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:#edf5e7;
+      font-size:1rem;
+    }
+
+    textarea{
+      resize:none;
+      height:140px;
+    }
+
+    button{
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:#6ab04c;
+      color:white;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#4f8a37;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#23351c;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    /* ANIMAÇÃO */
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    /* RESPONSIVO */
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.8rem;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- MENU -->
+
+  <nav>
+    <h2>🌿 Agrofloresta Viva</h2>
+
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+      <li><a href="#dicas">Dicas</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <header>
+
+    <div class="hero">
+
+      <h1>Agrofloresta Viva</h1>
+
+      <p>
+        Produzir alimentos em harmonia com a natureza,
+        recuperar o solo e restaurar ecossistemas através
+        da agricultura sustentável.
+      </p>
+
+      <a href="#sobre" class="btn">Conhecer Projeto</a>
+
+    </div>
+
+  </header>
+
+  <!-- SOBRE -->
+
+  <section id="sobre">
+
+    <div class="titulo">
+      <h2>O que é Agrofloresta?</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+          <h3>Produção Sustentável</h3>
+
+          <p>
+            Sistemas agroflorestais integram árvores,
+            alimentos e biodiversidade de forma equilibrada.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+          <h3>Recuperação do Solo</h3>
+
+          <p>
+            O cultivo diversificado melhora a fertilidade
+            e protege contra erosões.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+          <h3>Biodiversidade</h3>
+
+          <p>
+            A agrofloresta fortalece o equilíbrio ecológico
+            e ajuda no combate às mudanças climáticas.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BENEFÍCIOS -->
+
+  <section id="beneficios" class="beneficios">
+
+    <div class="titulo">
+      <h2>Benefícios</h2>
+    </div>
+
+    <ul>
+      <li>🌱 Recuperação ambiental</li>
+      <li>🌳 Reflorestamento natural</li>
+      <li>💧 Preservação da água</li>
+      <li>🍎 Produção saudável</li>
+      <li>🐝 Aumento da biodiversidade</li>
+    </ul>
+
+    <div class="contador-box">
+      <p>Árvores Plantadas</p>
+      <div class="contador" id="contador">0</div>
+    </div>
+
+  </section>
+
+  <!-- DICAS -->
+
+  <section id="dicas" class="dicas">
+
+    <div class="titulo">
+      <h2>Dicas Agroflorestais</h2>
+    </div>
+
+    <div class="dica-box">
+      <h3>🌿 Utilize Cobertura Morta</h3>
+      <p>
+        Proteja o solo utilizando folhas secas e matéria orgânica
+        para conservar umidade e nutrientes.
+      </p>
+    </div>
+
+    <div class="dica-box">
+      <h3>🌳 Misture Diferentes Espécies</h3>
+      <p>
+        Combine árvores, hortaliças e plantas frutíferas
+        para aumentar a biodiversidade.
+      </p>
+    </div>
+
+    <div class="dica-box">
+      <h3>💧 Preserve a Água</h3>
+      <p>
+        Crie sistemas de captação de água da chuva
+        e reduza desperdícios.
+      </p>
+    </div>
+
+    <div class="dica-box">
+      <h3>🐝 Incentive Polinizadores</h3>
+      <p>
+        Flores e plantas nativas ajudam a atrair abelhas
+        e outros polinizadores importantes.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- GALERIA -->
+
+  <section id="galeria">
+
+    <div class="titulo">
+      <h2>Galeria Natural</h2>
+    </div>
+
+    <div class="galeria">
+
+      <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=900&q=80">
+
+      <img src="https://images.unsplash.com/photo-1465379944081-7f47de8d74ac?auto=format&fit=crop&w=900&q=80">
+
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80">
+
+    </div>
+
+  </section>
+
+  <!-- CONTATO -->
+
+  <section id="contato">
+
+    <div class="titulo">
+      <h2>Entre em Contato</h2>
+    </div>
+
+    <form id="formulario">
+
+      <input type="text" placeholder="Seu nome" required>
+
+      <input type="email" placeholder="Seu e-mail" required>
+
+      <textarea placeholder="Digite sua mensagem"></textarea>
+
+      <button type="submit">Enviar Mensagem</button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Agrofloresta Viva —
+      Natureza e produção em harmonia 🌿
+    </p>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    // CONTADOR ANIMADO
+
+    let numero = 0;
+
+    const contador = document.getElementById('contador');
+
+    const intervalo = setInterval(() => {
+
+      numero += 10;
+
+      contador.textContent = numero;
+
+      if(numero >= 5000){
+        clearInterval(intervalo);
+      }
+
+    }, 15);
+
+    // FORMULÁRIO
+
+    const formulario = document.getElementById('formulario');
+
+    formulario.addEventListener('submit', function(e){
+
+      e.preventDefault();
+
+      alert('Mensagem enviada com sucesso 🌿');
+
+      formulario.reset();
+
+    });
+
+  </script>
+
+</body>
+</html>
